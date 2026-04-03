@@ -1,7 +1,8 @@
 import { useCart } from '../hooks/useCart';
 import CartItem from '../components/CartItem';
 
-const CartPage = () => {
+
+export default function CartPage () {
   const { cart, clearCart, totalPrice, itemCount } = useCart();
 
   if (cart.length === 0) {
@@ -75,4 +76,3 @@ const CartPage = () => {
   );
 }
 
-export default CartPage;

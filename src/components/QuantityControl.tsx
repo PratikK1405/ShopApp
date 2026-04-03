@@ -4,7 +4,8 @@ interface QuantityControlProps {
   onDecrement: () => void;
 }
 
-const QuantityControl=({ qty, onIncrement, onDecrement }: QuantityControlProps) => {
+
+export default function QuantityControl({ qty, onIncrement, onDecrement }: QuantityControlProps){
   return (
     <div className="inline-flex items-center rounded-xl border border-white/[0.08] bg-white/[0.04]">
       <button
@@ -31,5 +32,3 @@ const QuantityControl=({ qty, onIncrement, onDecrement }: QuantityControlProps) 
     </div>
   );
 }
-
-export default QuantityControl;

@@ -3,7 +3,7 @@ import QuantityControl from './QuantityControl';
 import type { CartItemType } from '../reducers/cartReducer';
 import { Link } from 'react-router-dom';
 
-const CartItem=({ item }: { item: CartItemType }) => {
+export default function CartItem({ item }: { item: CartItemType }) {
   const { updateQty, removeItem } = useCart();
 
   return (
@@ -57,5 +57,3 @@ const CartItem=({ item }: { item: CartItemType }) => {
     </div>
   );
 }
-
-export default CartItem;

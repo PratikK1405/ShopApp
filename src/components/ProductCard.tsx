@@ -13,7 +13,8 @@ interface Product {
   category: string;
 }
 
-const ProductCard = ({ product }: { product: Product }) => {
+
+export default function ProductCard({ product }: { product: Product }) {
   const { addItem } = useCart();
   const discountedPrice = product.price;
   const originalPrice = +(product.price / (1 - product.discountPercentage / 100)).toFixed(2);
@@ -105,5 +106,3 @@ const ProductCard = ({ product }: { product: Product }) => {
     </Link>
   );
 }
-
-export default ProductCard;

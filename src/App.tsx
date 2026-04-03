@@ -4,7 +4,8 @@ import ProductListPage from './pages/ProductListPage';
 import ProductDetailPage from './pages/ProductDetailPage';
 import CartPage from './pages/CartPage';
 
-function App() {
+
+export default function App() {
   return (
     <div>
       <div className="relative">
@@ -20,5 +21,3 @@ function App() {
     </div>
   );
 }
-
-export default App;
